@@ -6,9 +6,9 @@
 
 $\texttt{\color{#d5c3a2}I'm}$ $\texttt{\color{#ba928e}not}$ $\texttt{\color{#a45872}a badass,}$   $\texttt{\color{#87486f}I'm}$ $\texttt{\color{#4c2e50}not}$ $\texttt{\color{#ba928e}awesome.}$
 
-information later
+remaking later. you can cxh with me
 
-@bloodyweaponary - dumbass loser named wpnz. yes hi dad am katie   @Pixelbrickz - LEGGYYY HIIII MY CUTIE LEGGY
+@bloodyweaponary - dumbass loser named wpnz. yes hi dad am katie   @Pixelbrickz - hiii puzzles ilysmmm
 
 [atabook here](https://crimsonrodamrix.atabook.org/)
 
