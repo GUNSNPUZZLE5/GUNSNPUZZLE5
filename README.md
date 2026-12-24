@@ -1,15 +1,2 @@
-<div align="center">
-
-<img align="center" width="500" src="https://github.com/VICGENT/VICGENT/blob/c0721dd68be7e2f788e54e64f9021023a960f920/New%20Project(4).gif">
-
-   
-
-$\texttt{\color{#d5c3a2}I'm}$ $\texttt{\color{#ba928e}not}$ $\texttt{\color{#a45872}a badass,}$   $\texttt{\color{#87486f}I'm}$ $\texttt{\color{#4c2e50}not}$ $\texttt{\color{#ba928e}awesome.}$
-
-remaking later. you can cxh with me
-
-@bloodyweaponary - dumbass loser named wpnz. yes hi dad am katie   @Pixelbrickz - hiii puzzles ilysmmm
-
-[atabook here](https://crimsonrodamrix.atabook.org/)
-
-merry christmas. [sign my tree for the holidays](https://colormytree.me/2026/01KBEG4EFXAPPNDGV71PXW1TR3)
+<img align="right" width="560" src="https://github.com/GUNSNPUZZLE5/GUNSNPUZZLE5/blob/37f74cfb990c982787ebc9ec37b23bfdad11250a/Layer%202.png"> <img align="center" width="400" src="https://github.com/GUNSNPUZZLE5/GUNSNPUZZLE5/blob/37f74cfb990c982787ebc9ec37b23bfdad11250a/tumblr_15091e6cdfb80e42fe363e2a618e44b8_f9f8a99c_1280(1).png"> <div align="center"> $\texttt{\color{#575a3a}this}$ $\texttt{\color{#8a8867}a}$ $\texttt{\color{#575a3a}test}$
+<img align="center" width="400" src="https://github.com/GUNSNPUZZLE5/GUNSNPUZZLE5/blob/37f74cfb990c982787ebc9ec37b23bfdad11250a/tumblr_15091e6cdfb80e42fe363e2a618e44b8_f9f8a99c_1280(1).png">
