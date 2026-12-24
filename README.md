@@ -14,8 +14,11 @@ $${\color{#4e5247}C+H\ is\ always\ encouraged.}$$
 
 <img align="center" width="400" src="https://github.com/GUNSNPUZZLE5/GUNSNPUZZLE5/blob/37f74cfb990c982787ebc9ec37b23bfdad11250a/tumblr_15091e6cdfb80e42fe363e2a618e44b8_f9f8a99c_1280(1).png">
 
+ 
+
 <table>
 <tr>
 <td>
 </p>
 $${\color{#4e5247}Almost\ little\ to\ no\ DNI,\ but\ people\ under\ 13\ −\ and\ above\ 19+\ IWC.}$$
+
