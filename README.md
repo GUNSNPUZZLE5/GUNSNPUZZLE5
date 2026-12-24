@@ -2,7 +2,7 @@
   
 $\texttt{\color{#575a3a}It's only}$ $\texttt{\color{#8a8867}you, who can}$ $\texttt{\color{#575a3a}tell me apart.}$
 
-$${\color{#4e5247}੭﹕﹒ \color{#8a8867}Adware\ or\ any\ skin\ that\ you\ see\ me\ in.}$$
+$${\color{#4e5247}੭﹕﹒ \color{#8a8867}Adware,\ or\ any\ skin\ that\ you\ see\ me\ in.}$$
 
 <img align="center" width="100" src="https://github.com/GUNSNPUZZLE5/GUNSNPUZZLE5/blob/1fbc99eefa6b87b3a48914dd63ab0686de2c1806/PlushKeychain_MrWPNZ_1.png">
 
@@ -22,3 +22,4 @@ $${\color{#4e5247}C+H\ is\ always\ encouraged.}$$
 </p>
 $${\color{#4e5247}Almost\ little\ to\ no\ DNI,\ but\ people\ under\ 13\ −\ and\ above\ 19+\ IWC.}$$
 
+$${\color{#4e5247}I\ follow\ those\ who\ are\ my\ mutuals\ or\ people\ I\ find\ cool.\ SMG4/CAV\ fans\ interact.\ I\ also\ don't\ talk\ much,\ so\ be\ patient\ with\ me.\}$$
