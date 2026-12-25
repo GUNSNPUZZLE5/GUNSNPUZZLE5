@@ -25,3 +25,5 @@ $${\color{#4e5247}Almost\ little\ to\ no\ DNI,\ but\ people\ under\ 13\ −\ and
 $${\color{#4e5247}I\ follow\ those\ who\ are\ my\ mutuals\ or\ people\ I\ find\ cool.\}$$
 
 $${\color{#4e5247}SMG4/CAV\ fans\ interact.\ I\ also\ don't\ talk\ much,\ so\ be\ patient\ with\ me.\}$$
+
+$${\color{#4e5247}W2I\ with\ me.\ I'm\ mostly\ offtab\, or\ checking\ other\ people's\ github's.\}$$
