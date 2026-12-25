@@ -27,3 +27,5 @@ $${\color{#4e5247}I\ follow\ those\ who\ are\ my\ mutuals\ or\ people\ I\ find\ 
 $${\color{#4e5247}SMG4/CAV\ fans\ interact.\ I\ also\ don't\ talk\ much,\ so\ be\ patient\ with\ me.\}$$
 
 $${\color{#4e5247}W2I\ with\ me.\ I'm\ mostly\ offtab\, or\ checking\ other\ people's\ github's.\}$$
+
+$${\color{#4e5247}I\ forbid\ you\ to\ copying\ my\ skins,\ but\ asking\ for\ inspiration\ is\ fine.\}$$
