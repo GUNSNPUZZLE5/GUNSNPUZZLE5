@@ -22,7 +22,7 @@ $${\color{#4e5247}C+H\ is\ always\ encouraged.}$$
 </p>
 $${\color{#4e5247}Almost\ little\ to\ no\ DNI,\ but\ people\ under\ 13\ −\ and\ above\ 19+\ IWC.}$$
 
-$\texttt{\color{#575a3a}... Unless you are my mutual, of course.}$$
+$\texttt{\color{#575a3a}... Unless you are my mutual, of course.}$
 
 $${\color{#4e5247}I\ follow\ those\ who\ are\ my\ mutuals\ or\ people\ I\ find\ cool.\}$$
 
